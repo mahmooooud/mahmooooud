@@ -5,7 +5,7 @@
 Sole mobile engineer at **Kafaat** (Saudi Arabia, remote), building HR and employee-benefits products in Flutter. I work in Clean Architecture with Cubit/BLoC, and drop to native through platform channels when no reliable package exists — background location and geofencing on both platforms, SDK bridging, and device-integrity checks.
 
 📍 Cairo, Egypt · open to remote
-✉️ mahmoooudahmed2407@gmail.com · [LinkedIn](https://www.linkedin.com/in/mahmoud-ahmed-97472a142/) . [Portfolio]([https://www.linkedin.com/in/mahmoud-ahmed-97472a142/](https://mahmoud-ahmed-portfolio.lovable.app/))
+✉️ mahmoooudahmed2407@gmail.com · [LinkedIn](https://www.linkedin.com/in/mahmoud-ahmed-97472a142/) . [Portfolio](https://mahmoud-ahmed-portfolio.lovable.app/)
 
 ---
 
